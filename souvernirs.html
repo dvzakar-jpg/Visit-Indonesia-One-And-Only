@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Visit Indonesia ID - Souvenirs</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      body {
+        font-family: "Poppins", sans-serif;
+        margin: 0;
+        background-color: #f9fafa;
+        color: #333;
+      }
+      header {
+        background-color: #006c67;
+        color: white;
+        padding: 18px 50px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+      header nav a {
+        color: white;
+        margin-left: 20px;
+        text-decoration: none;
+        font-weight: 600;
+        transition: 0.3s;
+      }
+      header nav a:hover {
+        opacity: 0.7;
+      }
+
+      .title-section {
+        text-align: center;
+        margin: 50px 0 20px;
+        font-size: 32px;
+        font-weight: 700;
+        color: #014f4d;
+      }
+
+      .souvenir-card {
+        width: 80%;
+        background: #fff;
+        margin: 20px auto;
+        border-radius: 15px;
+        overflow: hidden;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        display: grid;
+        grid-template-columns: 45% 55%;
+        transition: 0.4s;
+        cursor: pointer;
+      }
+      .souvenir-card:hover {
+        transform: scale(1.02);
+        box-shadow: 0 10px 26px rgba(0, 0, 0, 0.18);
+      }
+      .souvenir-image {
+        height: 280px;
+        background-size: cover;
+        background-position: center;
+        transition: 0.3s;
+      }
+      .souvenir-card:hover .souvenir-image {
+        filter: brightness(1.2) saturate(1.4);
+      }
+      .souvenir-content {
+        padding: 25px;
+      }
+      .souvenir-content h2 {
+        font-size: 24px;
+        font-weight: 700;
+        color: #014f4d;
+        margin-bottom: 10px;
+      }
+      .souvenir-content p {
+        font-size: 16px;
+        line-height: 1.6;
+        opacity: 0.85;
+      }
+
+      .map-container {
+        width: 90%;
+        height: 350px;
+        margin: 50px auto;
+        border-radius: 12px;
+        overflow: hidden;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+        background-color: #e5e5e5;
+      }
+
+      footer {
+        padding: 25px;
+        text-align: center;
+        background-color: #003c3b;
+        color: white;
+        margin-top: 50px;
+      }
+
+      @media (max-width: 760px) {
+        .souvenir-card {
+          grid-template-columns: 100%;
+        }
+        .souvenir-image {
+          height: 200px;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <header>
+      <div style="font-size: 22px; font-weight: 700">Visit Indonesia ID</div>
+      <nav>
+        <a href="index.html">Home</a>
+      </nav>
+    </header>
+
+    <section class="title-section">Java Souvenirs 🎁</section>
+
+    <!-- Souvenir 1: Batik Clothing & Accessories -->
+    <div class="souvenir-card">
+      <div
+        class="souvenir-image"
+        style="background-image: url('IMG_3819.jpeg')"
+      ></div>
+      <div class="souvenir-content">
+        <h2>Batik Clothing</h2>
+        <p>
+          A wearable piece of Javanese heritage. From shirts and dresses to
+          handcrafted bags and shoes, batik transforms traditional art into
+          stylish fashion. Each motif symbolizes character, identity, and the
+          cultural values of its origin.
+        </p>
+      </div>
+    </div>
+
+    <!-- Souvenir 2: Bakpia -->
+    <div class="souvenir-card">
+      <div
+        class="souvenir-image"
+        style="background-image: url('IMG_3820.jpeg')"
+      ></div>
+      <div class="souvenir-content">
+        <h2>Bakpia (Yogyakarta)</h2>
+        <p>
+          Soft on the outside, filled with sweet mung bean paste inside.
+          Influenced by Chinese pastry culture, Bakpia has become the signature
+          treat of Yogyakarta, a bite-sized souvenir of warmth and hospitality.
+        </p>
+      </div>
+    </div>
+
+    <!-- Souvenir 3: Keychain Craft -->
+    <div class="souvenir-card">
+      <div
+        class="souvenir-image"
+        style="background-image: url('IMG_3818.jpeg')"
+      ></div>
+      <div class="souvenir-content">
+        <h2>Accessories</h2>
+        <p>
+          A small yet memorable keepsake crafted by local artisans. Often
+          inspired by iconic symbols like Borobudur, Wayang characters, or
+          cultural ornaments who's simple, affordable, and a token of
+          appreciation for Indonesia’s creativity.
+        </p>
+      </div>
+    </div>
+
+    <!-- Souvenir 4: Local Artist Painting -->
+    <div class="souvenir-card">
+      <div
+        class="souvenir-image"
+        style="background-image: url('IMG_3813.jpeg')"
+      ></div>
+      <div class="souvenir-content">
+        <h2>Local Artist Painting</h2>
+        <p>
+          A unique artwork capturing Indonesia’s scenery, spirituality, and
+          community life. Every brushstroke shares the soul of the artist, a
+          special collectible that carries personal stories from the land of a
+          thousand charms.
+        </p>
+      </div>
+    </div>
+
+    <!-- Google Map Preview Space -->
+    <section class="map-container">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d505979.64586416713!2d110.36690390000001!3d-7.7934264!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e7a59004fc8ee3f%3A0x62f833426761746b!2sKrisna%20Oleh-Oleh%20Nusantara%20Jogja!5e0!3m2!1sid!2sid!4v1763890033678!5m2!1sid!2sid"
+        width="1270"
+        height="600"
+        style="border: 0"
+        allowfullscreen=""
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+      ></iframe>
+    </section>
+
+    <footer>
+      &copy; 2025 Visit Indonesia. Explore, experience, love. Designed by
+      dvzakar@gmail.com.
+    </footer>
+  </body>
+</html>

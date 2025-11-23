@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Visit Indonesia ID - Batik</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      body {
+        font-family: "Poppins", sans-serif;
+        margin: 0;
+        background-color: #f9fafa;
+        color: #333;
+      }
+      header {
+        background-color: #006c67;
+        color: white;
+        padding: 18px 50px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+      header nav a {
+        color: white;
+        margin-left: 20px;
+        text-decoration: none;
+        font-weight: 600;
+        transition: 0.3s;
+      }
+      header nav a:hover {
+        opacity: 0.7;
+      }
+
+      .title-section {
+        text-align: center;
+        margin: 50px 0 20px;
+        font-size: 32px;
+        font-weight: 700;
+        color: #014f4d;
+      }
+
+      .batik-card {
+        width: 80%;
+        background: #fff;
+        margin: 20px auto;
+        border-radius: 15px;
+        overflow: hidden;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        display: grid;
+        grid-template-columns: 45% 55%;
+        transition: 0.4s;
+        cursor: pointer;
+      }
+      .batik-card:hover {
+        transform: scale(1.02);
+        box-shadow: 0 10px 26px rgba(0, 0, 0, 0.18);
+      }
+      .batik-image {
+        height: 280px;
+        background-size: cover;
+        background-position: center;
+        transition: 0.3s;
+      }
+      .batik-card:hover .batik-image {
+        filter: brightness(1.2) saturate(1.4);
+      }
+      .batik-content {
+        padding: 25px;
+      }
+      .batik-content h2 {
+        font-size: 24px;
+        font-weight: 700;
+        color: #014f4d;
+        margin-bottom: 10px;
+      }
+      .batik-content p {
+        font-size: 16px;
+        line-height: 1.6;
+        opacity: 0.85;
+      }
+
+      footer {
+        padding: 25px;
+        text-align: center;
+        background-color: #003c3b;
+        color: white;
+        margin-top: 50px;
+      }
+
+      @media (max-width: 760px) {
+        .batik-card {
+          grid-template-columns: 100%;
+        }
+        .batik-image {
+          height: 200px;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <header>
+      <div style="font-size: 22px; font-weight: 700">Visit Indonesia ID</div>
+      <nav>
+        <a href="index.html">Home</a>
+      </nav>
+    </header>
+
+    <section class="title-section">Batik Indonesia 🎨</section>
+
+    <!-- CARD 1: Batik Mega Mendung -->
+    <div class="batik-card">
+      <div
+        class="batik-image"
+        style="background-image: url('batikcirebon.png')"
+      ></div>
+      <div class="batik-content">
+        <h2>Mega Mendung (Cirebon)</h2>
+        <p>
+          Born from the coastal kingdom of Cirebon, Mega Mendung reflects
+          layered clouds stretching across the sky. The motif carries a message
+          of emotional balance like patience, calmness, and the ability to stay
+          collected even in turmoil. Its aesthetic blends local culture with
+          Chinese artistic influence, symbolizing harmony through diversity.
+        </p>
+      </div>
+    </div>
+
+    <!-- CARD 2: Batik Parang -->
+    <div class="batik-card">
+      <div
+        class="batik-image"
+        style="background-image: url('parang.webp')"
+      ></div>
+      <div class="batik-content">
+        <h2>Parang (Yogyakarta)</h2>
+        <p>
+          A legendary motif once reserved for Javanese royalty. The diagonal
+          wave-like pattern represents an unbreakable spirit, a strength that
+          never stops moving, like the ocean tirelessly shaping the land. Parang
+          is a reminder of continuity, resilience, and the never-ending pursuit
+          of life’s purpose.
+        </p>
+      </div>
+    </div>
+
+    <!-- CARD 3: Batik Kawung -->
+    <div class="batik-card">
+      <div
+        class="batik-image"
+        style="background-image: url('kawung.jpg')"
+      ></div>
+      <div class="batik-content">
+        <h2>Kawung (Solo)</h2>
+        <p>
+          Inspired by the cross-section of the aren fruit or the purity of a
+          lotus flower. Kawung symbolizes clarity of mind, noble character, and
+          inner balance. The symmetrical arrangement reflects control over
+          desires, reminding the wearer to live in alignment with higher values.
+        </p>
+      </div>
+    </div>
+
+    <footer>
+      &copy; 2025 Visit Indonesia. Explore, experience, love. Designed by
+      dvzakar@gmail.com.
+    </footer>
+  </body>
+</html>
